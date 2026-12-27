@@ -1,0 +1,19 @@
+[2J[H
+
+C R U M B T R A I L
+
+m you, eating every crumb .
+C cat, follows your scent trail
+S shadow, copies your every step
+wasd or arrows move, q quits
+00 of 60 crumbs
+
+###############
+#C..#.....#..S#
+#.#.#.###.#.#.#
+#...#.....#...#
+#.#.###.###.#.#
+#.............#
+#.#.#.#.#.#.#.#
+#...#. m..#...#
+###############

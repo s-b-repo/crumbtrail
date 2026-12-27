@@ -1,0 +1,9 @@
+# Compiled binaries
+/malbolge
+generator/gen
+*.o
+*.out
+
+# Python cache
+__pycache__/
+*.py[cod]
